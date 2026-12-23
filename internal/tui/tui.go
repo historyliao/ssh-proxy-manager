@@ -9,10 +9,10 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/config"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/logging"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/store"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/supervisor"
+	"github.com/historyliao/ssh-proxy-manager/internal/config"
+	"github.com/historyliao/ssh-proxy-manager/internal/logging"
+	"github.com/historyliao/ssh-proxy-manager/internal/store"
+	"github.com/historyliao/ssh-proxy-manager/internal/supervisor"
 )
 
 type mode int

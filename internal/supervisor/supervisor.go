@@ -13,10 +13,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/config"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/logging"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/sshcmd"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/store"
+	"github.com/historyliao/ssh-proxy-manager/internal/config"
+	"github.com/historyliao/ssh-proxy-manager/internal/logging"
+	"github.com/historyliao/ssh-proxy-manager/internal/sshcmd"
+	"github.com/historyliao/ssh-proxy-manager/internal/store"
 )
 
 const (

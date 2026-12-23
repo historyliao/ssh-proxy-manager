@@ -10,11 +10,11 @@ import (
 	"sync"
 	"time"
 
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/config"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/logging"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/osautostart"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/store"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/supervisor"
+	"github.com/historyliao/ssh-proxy-manager/internal/config"
+	"github.com/historyliao/ssh-proxy-manager/internal/logging"
+	"github.com/historyliao/ssh-proxy-manager/internal/osautostart"
+	"github.com/historyliao/ssh-proxy-manager/internal/store"
+	"github.com/historyliao/ssh-proxy-manager/internal/supervisor"
 )
 
 const callTimeout = 60 * time.Second

@@ -7,7 +7,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/config"
+	"github.com/historyliao/ssh-proxy-manager/internal/config"
 )
 
 const (

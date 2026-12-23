@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/config"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/supervisor"
+	"github.com/historyliao/ssh-proxy-manager/internal/config"
+	"github.com/historyliao/ssh-proxy-manager/internal/supervisor"
 )
 
 func newTargetManager(t *testing.T) *supervisor.Manager {

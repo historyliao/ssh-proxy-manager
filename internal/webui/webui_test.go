@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/control"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/supervisor"
+	"github.com/historyliao/ssh-proxy-manager/internal/control"
+	"github.com/historyliao/ssh-proxy-manager/internal/supervisor"
 )
 
 func newTestServer(t *testing.T) *Server {

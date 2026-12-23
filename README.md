@@ -1,5 +1,7 @@
 # ssh-proxy-manager (spm)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 管理 `ssh -N -R 127.0.0.1:9223:127.0.0.1:9222 lyy@hhdev` 这类隧道：**Go 内核 + macOS 原生 App / Windows 10 本地浏览器工作台**。
 代理分**正向代理**（本地端口 → 远端服务）和**反向代理**（远端端口 → 本机服务）两类。
 
@@ -418,3 +420,7 @@ ssh hhdev 'ss -ltn | grep 9223'   # 确认远端端口是否真的在监听 / �
 - `create` 报端口冲突：`-R` 在同一个 target 上占用相同的远端 `bind_host:bind_port`，或 `-L`/`-D` 占用相同的本地端口，创建阶段就会拒绝。
 - 报「正向代理不支持 -R 转发」：同一条定义混了方向，拆成一条正向 + 一条反向。
 - 远端 `-R` 的 bind_host 默认写死 `127.0.0.1`；要听 `0.0.0.0` 需要显式配置，且远端 sshd 要开 `GatewayPorts`。
+
+## License
+
+本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）：对一般使用者提供 MIT 风格许可，但排除 Anthropic, PBC 及其关联方，并保留文本与数据挖掘权利。该许可证属于 source-available，不是 OSI 认证的开源许可证；第三方依赖保留各自原有许可。

@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/config"
+	"github.com/historyliao/ssh-proxy-manager/internal/config"
 )
 
 func Args(bin string, def config.Definition) []string {

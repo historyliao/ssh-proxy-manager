@@ -4,7 +4,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/config"
+	"github.com/historyliao/ssh-proxy-manager/internal/config"
 )
 
 func sampleDefinition(name, ref string) config.Definition {

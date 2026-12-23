@@ -1,4 +1,4 @@
-module github.com/historyliao/usefull-tools/ssh-proxy-manager
+module github.com/historyliao/ssh-proxy-manager
 
 go 1.25
 

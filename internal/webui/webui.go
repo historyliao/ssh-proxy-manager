@@ -14,8 +14,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/control"
-	"github.com/historyliao/usefull-tools/ssh-proxy-manager/internal/supervisor"
+	"github.com/historyliao/ssh-proxy-manager/internal/control"
+	"github.com/historyliao/ssh-proxy-manager/internal/supervisor"
 )
 
 //go:embed static
